@@ -1,5 +1,4 @@
-# Setting Up Jarvis
-Prerequisites:
+# Prerequisites:
 
 - Raspberry Pi 3
 - Speakers
@@ -9,4 +8,6 @@ Prerequisites:
 - USB Storage Device For Music
 - USB Serial Cable To Arduino
 - Power Source For The Pi
-- Display (If You Want The HUD)
+- HDMI Display (If You Want The HUD)
+- Cooling (Heat Sinks or Fan)
+- Power Source For Fan, Speakers, and Display (If Needed)
