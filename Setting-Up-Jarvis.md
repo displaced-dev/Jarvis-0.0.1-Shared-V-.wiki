@@ -11,3 +11,6 @@
 - HDMI Display (If You Want The HUD)
 - Cooling (Heat Sinks or Fan)
 - Power Source For Fan, Speakers, and Display (If Needed)
+
+# Installing Jarvis
+To Install Jarvis, Simply Run `sudo sh install.sh`
