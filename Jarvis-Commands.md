@@ -10,7 +10,7 @@
 * Temperature
 * Pressure
 * Humidity
-* Forecast
+* Forecast (Coming soon)
 ## Fun
 * Joke
 * Flip a coin
