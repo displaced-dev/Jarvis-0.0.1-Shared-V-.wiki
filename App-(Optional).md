@@ -10,11 +10,9 @@ First, pair your phone with the pi:
 4. On your phone, simply go to bluetooth settings and pair with the raspberry pi.
 5. Type `exit`
 
-Next, go to line 239 in JARVIS.py. It should look something like this:
+Next, go to line 75 in commands.py. It should look something like this:
 <br>
-`uuid = "94f39d29-7d6d-437d-973b-fba39e49d4ee"`
-<br>
-Change the number in quotes to your uuid. Do this on line 251 as well.
+`addr = "50:55:27:8C:E1:06"`
 <br>
 If you need help finding your uuid go to: [https://github.com/HackerVis/Jarvis-0.0.1-Shared-V-/wiki/App-Help](https://github.com/HackerVis/Jarvis-0.0.1-Shared-V-/wiki/App-Help)
 
