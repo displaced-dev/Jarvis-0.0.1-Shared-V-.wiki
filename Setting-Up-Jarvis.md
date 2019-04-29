@@ -13,4 +13,5 @@
 - Power Source For Fan, Speakers, and Display (If Needed)
 
 # Installing Jarvis
+To Download Jarvis, Run `sudo git clone https://github.com/HackerVis/Jarvis-0.0.1-Shared-V-.git` in your home directory
 To Install Jarvis, Simply Run `sudo sh install.sh`
