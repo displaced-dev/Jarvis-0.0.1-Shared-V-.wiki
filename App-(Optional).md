@@ -1,4 +1,4 @@
-# Setting up the app
+# Setting up the App
 
 If you wish to use the app, you can easily use it.
 
