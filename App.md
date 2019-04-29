@@ -19,4 +19,5 @@ Change the number in quotes to your uuid. Do this on line 251 as well.
 If you need help finding your uuid go to: [https://github.com/HackerVis/Jarvis-0.0.1-Shared-V-/wiki/App-Help](https://github.com/HackerVis/Jarvis-0.0.1-Shared-V-/wiki/App-Help)
 
 Once that is all complete, you can use that app freely!
+<br>
 The password is JarvisV1, though you can change it.
