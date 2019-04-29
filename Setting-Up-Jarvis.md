@@ -15,6 +15,7 @@
 # Installing Jarvis
 To Download Jarvis, Run `sudo git clone https://github.com/HackerVis/Jarvis-0.0.1-Shared-V-.git` in your home directory
 Then, move to that directory `cd Jarvis-0.0.1-Shared-V-.git`. Then, run these commands:
+* `sudo apt-get install flac`
 * `sudo python3 -m pip install -r requirements.txt`
 * `sudo apt-get install python3-pyaudio`
 * `sudo apt-get install espeak`
