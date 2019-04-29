@@ -6,6 +6,10 @@ Solder the NeoPixel ring to the Arduino. Solder Ground to Ground, Power to 5V an
 
 # Serial Cable
 Take a usb cable that is included with most Arduinos and hook up the arduino and the pi over USB. You now can control the ring simply by asking Jarvis to change the color to an RGB Value. 
+
+# Changing Code
+Change `usingArduino = False` to `usingArduino = True` in JARVIS.py
+
 <br>
 
 Example:
