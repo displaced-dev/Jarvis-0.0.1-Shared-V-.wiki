@@ -1,12 +1,12 @@
 # Commands
 
 ## General
-* time
-* date
-* what's up
-* help
+* Time
+* Date
+* What's Up
+* Help
 ## Weather
-* weather
+* Weather
 * Temperature
 * Pressure
 * Humidity
