@@ -3,12 +3,12 @@
 - Raspberry Pi 3
 - Speakers
 - USB MIC
-- Arduino Plugged In (With Code Flashed)
-- Arduino NEOPIXEL Ring
-- USB Storage Device For Music
-- USB Serial Cable To Arduino
+- Arduino Plugged In (With Code Flashed) (Optional)
+- Arduino NEOPIXEL Ring (Optional)
+- USB Storage Device For Music (Optional)
+- USB Serial Cable To Arduino (Optional)
 - Power Source For The Pi
-- HDMI Display (If You Want The HUD)
+- HDMI Display (If You Want The HUD) (Optional)
 - Cooling (Heat Sinks or Fan)
 - Power Source For Fan, Speakers, and Display (If Needed)
 
