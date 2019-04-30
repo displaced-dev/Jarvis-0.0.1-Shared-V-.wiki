@@ -31,3 +31,13 @@
 * Navigation To A Place
 * Next Direction
 * Previous Direction
+## Math
+* Add
+* Subtract
+* Multiply
+* Divide 
+* Square
+* Square Root
+* Exponents
+* Pi
+* Random Number
